@@ -1,0 +1,10 @@
+[
+  {
+    "attempt": 1,
+    "timestamp": 1780738636.4622986,
+    "error_type": "IMPORT_ERROR",
+    "error_msg": "\u2717 package.json is missing",
+    "file": "",
+    "fix_applied": "static auto_correct: IMPORT_ERROR"
+  }
+]
